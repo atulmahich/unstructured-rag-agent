@@ -1,0 +1,6 @@
+andas
+beautifulsoup4
+requests
+sentence-transformers
+huggingface_hub
+gradio
